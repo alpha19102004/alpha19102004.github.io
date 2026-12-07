@@ -56,7 +56,9 @@ body{background:#fbfcfe}.topbar{background:rgba(251,252,254,.97)}.layout{padding
 .paper-links{align-items:flex-start}
 .paper-link{transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}
 .paper-link:hover{transform:translateY(-2px);box-shadow:0 4px 10px #1c3f6314}
-details.abstract summary{list-style:none;cursor:pointer;user-select:none;display:inline-flex;align-items:center;gap:6px}
+details.abstract summary{list-style:none;cursor:pointer;user-select:none;display:flex;width:max-content;align-items:center;gap:6px}
+.paper-links a.paper-link,details.abstract summary.paper-link{align-items:center;box-sizing:border-box;height:30px;line-height:1}
+.paper-links a.paper-link{display:inline-flex}
 details.abstract summary::-webkit-details-marker{display:none}
 details.abstract summary::after{content:"+";font-weight:700;transition:transform .3s}
 details.abstract[open]{flex-basis:100%}
