@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Cartoon avatar of Phan Anh">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a9ad6"/>
+      <stop offset=".6" stop-color="#1b5e96"/>
+      <stop offset="1" stop-color="#0f3b63"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".35" cy=".3" r=".65">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1.6" fill="#fff" fill-opacity=".14"/>
+    </pattern>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8d7bb"/>
+      <stop offset="1" stop-color="#f0c19e"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2932"/>
+      <stop offset="1" stop-color="#16141a"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6eef6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background, same family as the site -->
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#dots)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2">
+    <ellipse cx="300" cy="300" rx="250" ry="96" transform="rotate(-24 300 300)"/>
+  </g>
+  <circle cx="520" cy="196" r="9" fill="#86cdf0"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" fill="#fff" fill-opacity=".22">
+    <text x="58" y="150" font-size="56">α</text>
+    <text x="482" y="120" font-size="40" font-style="normal">∑</text>
+  </g>
+
+  <g transform="translate(300 332) scale(.9) translate(-300 -332)">
+    <!-- back hair: full, rounded volume -->
+    <path d="M110 330 C88 150 172 28 300 28 C428 28 512 150 490 330 C476 318 466 296 460 270 L140 270 C134 296 124 318 110 330 Z" fill="url(#hair)"/>
+
+    <!-- neck -->
+    <path d="M234 440 L234 532 Q300 570 366 532 L366 440 Z" fill="#e8b48f"/>
+    <ellipse cx="300" cy="510" rx="70" ry="22" fill="#d99c78" opacity=".55"/>
+
+    <!-- shirt -->
+    <path d="M10 700 C18 594 90 552 214 524 L300 560 L386 524 C510 552 582 594 590 700 Z" fill="url(#shirt)" stroke="#c9d8e6" stroke-width="3"/>
+    <path d="M214 520 L240 496 L300 560 L262 608 Z" fill="#fff" stroke="#b9cbdc" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M386 520 L360 496 L300 560 L338 608 Z" fill="#fff" stroke="#b9cbdc" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M300 560 L300 700" stroke="#c9d8e6" stroke-width="3"/>
+    <circle cx="300" cy="594" r="5" fill="#dfe8f1" stroke="#b9cbdc" stroke-width="2"/>
+
+    <!-- ears -->
+    <ellipse cx="149" cy="340" rx="18" ry="30" fill="#efbf9c"/>
+    <ellipse cx="451" cy="340" rx="18" ry="30" fill="#efbf9c"/>
+    <path d="M145 326 Q137 340 147 356" stroke="#d99c78" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M455 326 Q463 340 453 356" stroke="#d99c78" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- face: oval with full cheeks -->
+    <path d="M152 262 C150 412 210 518 300 526 C390 518 450 412 448 262 C448 162 396 118 300 118 C204 118 152 162 152 262 Z" fill="url(#skin)"/>
+    <path d="M186 448 C220 500 262 520 300 526 C338 520 380 500 414 448 C384 488 344 508 300 510 C256 508 216 488 186 448 Z" fill="#e9b28d" opacity=".45"/>
+
+    <!-- bangs: two swept halves, tapered strands, short centre part -->
+    <path d="M134 262 C122 150 196 60 300 56 L300 196 Q296 222 286 240 Q278 256 276 272 Q273 256 264 240 Q253 254 248 268 Q245 252 236 236 Q224 255 218 274 Q215 256 206 238 Q195 253 190 268 Q187 254 178 240 Q167 257 162 274 Q161 260 154 246 Q144 259 140 272 Q140 267 134 262 Z" fill="url(#hair)"/>
+    <path d="M466 262 C478 150 404 60 300 56 L300 196 Q304 222 314 240 Q322 256 324 272 Q327 256 336 240 Q347 254 352 268 Q355 252 364 236 Q376 255 382 274 Q385 256 394 238 Q405 253 410 268 Q413 254 422 240 Q433 257 438 274 Q439 260 446 246 Q456 259 460 272 Q460 267 466 262 Z" fill="url(#hair)"/>
+    <g fill="none" stroke="#4a4552" stroke-width="3.5" stroke-linecap="round" opacity=".6">
+      <path d="M214 112 Q190 170 196 250"/>
+      <path d="M258 84 Q246 160 254 248"/>
+      <path d="M346 84 Q358 160 348 250"/>
+      <path d="M392 114 Q416 170 412 252"/>
+    </g>
+    <path d="M232 70 Q262 56 290 60" stroke="#5a5462" stroke-width="5" fill="none" stroke-linecap="round" opacity=".5"/>
+
+    <!-- eyes: calm, slightly narrow -->
+    <ellipse cx="228" cy="326" rx="11" ry="9" fill="#2a2029"/>
+    <ellipse cx="372" cy="326" rx="11" ry="9" fill="#2a2029"/>
+    <circle cx="224" cy="322" r="3.4" fill="#fff"/>
+    <circle cx="368" cy="322" r="3.4" fill="#fff"/>
+    <path d="M204 321 Q228 309 254 320" stroke="#26212a" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M346 320 Q372 309 396 321" stroke="#26212a" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+    <!-- glasses: large rounded-rectangle, translucent rose-gold frames -->
+    <g fill="#ffffff" fill-opacity=".14" stroke="#b78388" stroke-width="6" stroke-linejoin="round">
+      <rect x="160" y="268" width="128" height="98" rx="26"/>
+      <rect x="312" y="268" width="128" height="98" rx="26"/>
+    </g>
+    <path d="M288 294 Q300 284 312 294" stroke="#b78388" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M160 292 L144 298 M440 292 L456 298" stroke="#b78388" stroke-width="6" stroke-linecap="round"/>
+    <path d="M178 286 L198 281 M330 286 L350 281" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+
+    <!-- nose -->
+    <path d="M304 336 Q298 362 292 376" stroke="#d99c78" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M282 386 Q300 398 318 386" stroke="#c98a68" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <!-- cheeks -->
+    <ellipse cx="200" cy="406" rx="24" ry="13" fill="#f2998c" opacity=".32"/>
+    <ellipse cx="400" cy="406" rx="24" ry="13" fill="#f2998c" opacity=".32"/>
+
+    <!-- mouth: fuller lips, gentle smile -->
+    <path d="M266 442 Q283 433 300 438 Q317 433 334 442 Q300 449 266 442 Z" fill="#cf7f7f"/>
+    <path d="M268 443 Q300 470 332 443 Q300 452 268 443 Z" fill="#e39a94"/>
+    <path d="M262 440 Q300 452 338 440" stroke="#a85a5a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
