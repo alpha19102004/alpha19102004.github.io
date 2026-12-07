@@ -1,0 +1,83 @@
+{
+  "updated": "December 2026",
+  "highlight_names": [
+    "N. P. A. Phan"
+  ],
+  "news": [
+    {
+      "date": "Oct 2026",
+      "text": "Our paper “YOLO26-Guided SAM Prompting and Mask Selection for Lightweight PCB Defect Inspection” was accepted at the 12th International Conference on Intelligent Information Technology (ICIIT)."
+    },
+    {
+      "date": "Aug 2026",
+      "text": "Our paper “Section-Aware RAG with Evidence Reranking for Biomedical Question Answering” was accepted at the 5th International Conference on Advances in Information and Communication Technology (ICTA)."
+    },
+    {
+      "date": "Feb 2026",
+      "text": "Joined the Deep Learning and Application Group as a Research Assistant, supervised by",
+      "url": "https://scholar.google.com/citations?hl=vi&user=vurntaoAAAAJ",
+      "label": "Dr. Le Duc Anh"
+    },
+    {
+      "date": "Sep 2025",
+      "text": "Our paper “Global Horizontal Irradiance Prediction Using Interpretable Tiny Machine Learning” was accepted at the 2025 IEEE Asia Meeting on Environment and Electrical Engineering (EEE-AM).",
+      "url": "https://doi.org/10.1109/EEE-AM66675.2025.11473413",
+      "label": "Read the paper"
+    },
+    {
+      "date": "Mar 2025",
+      "text": "Joined the University of Science and Technology of Hanoi (USTH) as an Undergraduate Research Assistant."
+    }
+  ],
+  "publications": [
+    {
+      "year": 2026,
+      "venue": "Under review",
+      "status": "Preprint",
+      "title": "Personalized Federated Learning via Similarity-Based Encoder Aggregation for Photovoltaic Power Forecasting",
+      "authors": "N. P. A. Phan",
+      "links": {},
+      "type": "preprint",
+      "venue_full": "Manuscript under review"
+    },
+    {
+      "year": 2027,
+      "venue": "ICIIT 2027",
+      "status": "Accepted",
+      "title": "YOLO26-Guided SAM Prompting and Mask Selection for Lightweight PCB Defect Inspection",
+      "authors": "N. P. A. Phan, H. V. T. Tuyet, V. H. Bui, A. T. Phan, V. C. Bui",
+      "links": {},
+      "type": "conference",
+      "venue_full": "The 12th International Conference on Intelligent Information Technology (ICIIT 2027), Ho Chi Minh City, Vietnam",
+      "image": "images/venues/iciit.jpg",
+      "image_alt": "ICIIT 2027 conference"
+    },
+    {
+      "year": 2026,
+      "venue": "ICTA 2026",
+      "status": "Accepted",
+      "title": "Section-Aware RAG with Evidence Reranking for Biomedical Question Answering",
+      "authors": "N. P. A. Phan, T. X. T. Lam, A. D. Le",
+      "links": {},
+      "type": "conference",
+      "venue_full": "The 5th International Conference on Advances in Information and Communication Technology (ICTA 2026), Lecture Notes in Networks and Systems, Springer",
+      "image": "images/venues/icta.jpg",
+      "image_alt": "ICTA conference logo",
+      "abstract": "Most retrieval-augmented generation (RAG) systems retrieve biomedical text without considering document structure, treating all chunks equally even though evidence quality varies across sections. We propose Section-Aware RAG (SA-RAG), a framework that integrates section structure into the retrieval and reranking pipeline via two contributions: (1) a learnable section evidence prior trained with pairwise ranking loss to discover which sections most frequently contain supporting evidence, and (2) a relevance-gated reranking mechanism that applies section weighting only to high-scoring chunks. On a benchmark of 1,270 full-text diabetes articles from PubMed Central with 100 annotated question-answer pairs, SA-RAG raises Precision@3 from 0.4667 to 0.5333 and MRR@3 from 0.7000 to 0.7833 compared with a hybrid baseline. Downstream evaluation across five large language models shows that retrieval gains translate into better answers for GPT-4o and Claude Sonnet 4.6: Macro-F1 improves from 0.3076 to 0.4316 for GPT-4o and from 0.2585 to 0.3127 for Claude Sonnet 4.6, while smaller open-weight models benefit less. These results suggest that SA-RAG is a lightweight and effective strategy for biomedical question answering."
+    },
+    {
+      "year": 2025,
+      "venue": "IEEE EEE-AM 2025",
+      "title": "Global Horizontal Irradiance Prediction Using Interpretable Tiny Machine Learning",
+      "authors": "H. V. T. Tuyet, Q. D. Nguyen, A. T. Phan, N. P. A. Phan, A. D. Tran, V. C. Bui",
+      "links": {
+        "Paper": "https://doi.org/10.1109/EEE-AM66675.2025.11473413"
+      },
+      "type": "conference",
+      "venue_full": "The 2025 IEEE Asia Meeting on Environment and Electrical Engineering (EEE-AM 2025), IEEE",
+      "image": "images/venues/eeeam.jpg",
+      "image_alt": "EEE-AM 2025 conference logo",
+      "abstract": "In distributed energy management systems, there is a critical need to provide low-cost, real-time, on-site Global Horizontal Irradiance (GHI) forecasting data. For this need, Tiny Machine Learning (TinyML) techniques on edge devices are a valuable and cost-effective solution. The paper investigates Tiny Transformer, a lightweight transformer version that performs better on time series data and is well-suited for edge devices. To evaluate the model's performance, two general tiny models, including RNN and ANN, are used. The collected data for model development query from an open weather data website, such as temperature, humidity, wind speed, sunshine duration, GHI, and hour of day. On Raspberry Pi and PCs, the results show that Tiny Transformer outperforms other models in terms of size, inference time, and accuracy. The highlight of this paper is the utilization of lookback with threshold error for model degradation analysis and the XAI method, SHAP (Shapley Additive Explanations) technique, to account for the influence of features on the model prediction. The paper shows the feasibility of implementing TinyML models and embedded AI on edge computing for energy prediction."
+    }
+  ]
+}

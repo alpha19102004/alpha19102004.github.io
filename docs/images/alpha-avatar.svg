@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Alpha avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a9ad6"/>
+      <stop offset=".55" stop-color="#1b5e96"/>
+      <stop offset="1" stop-color="#0f3b63"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".38" cy=".32" r=".6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1.6" fill="#ffffff" fill-opacity=".16"/>
+    </pattern>
+    <linearGradient id="glyph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d6ecfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#dots)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <!-- faint orbit lines -->
+  <g fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="2">
+    <ellipse cx="300" cy="300" rx="236" ry="92" transform="rotate(-24 300 300)"/>
+    <ellipse cx="300" cy="300" rx="236" ry="92" transform="rotate(30 300 300)"/>
+  </g>
+  <circle cx="512" cy="208" r="10" fill="#86cdf0"/>
+  <circle cx="104" cy="420" r="7" fill="#86cdf0" fill-opacity=".8"/>
+  <!-- faint math symbols -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" fill="#ffffff" fill-opacity=".2">
+    <text x="92" y="150" font-size="54">∇</text>
+    <text x="458" y="476" font-size="50">θ</text>
+    <text x="452" y="140" font-size="44" font-style="normal">∑</text>
+    <text x="96" y="512" font-size="46">λ</text>
+  </g>
+  <!-- alpha -->
+  <text x="296" y="388" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="330" fill="#0b2c4a" fill-opacity=".25">α</text>
+  <text x="290" y="380" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="330" fill="url(#glyph)">α</text>
+</svg>
